@@ -1,7 +1,3 @@
-# Frontend Routes
-
-# User-facing routes
-
 ## ```/```
 ### Home page
 This page displays the five key Images that rotate, a navigation bar with login/signup or logout buttons, and a footer with the creator's information.
