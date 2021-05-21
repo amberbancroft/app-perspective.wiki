@@ -1,11 +1,7 @@
 # MVP Feature List
+Perspective, a Flickr clone, is a website for users to post digital media such as photos about their personal interests. It allows a community to form around photography enthusiasts! 
 
-
-# MVP List
-
-SITENAME, a Flickr clone, is a website for users to post digital media such as photos about their personal interests. It allows a community to form around photography enthusiasts! 
-
-## 1. New account creation, login, log out, and guest/demo login 
+## 1. New account creation, login, log out, and guest/demo log in 
 * Users can sign up, log in, and log out
 * Demo logged in user to demonstrate user features
 * If the user is not logged in they can only view photos, albums, and comments
